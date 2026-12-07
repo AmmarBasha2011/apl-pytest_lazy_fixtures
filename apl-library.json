@@ -1,0 +1,20 @@
+{
+  "name": "pytest_lazy_fixtures",
+  "package": "pytest-lazy-fixtures",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_lazy_fixtures — مكتبة pytest_lazy_fixtures للغة APL للغة APL",
+  "description": "مكتبة pytest_lazy_fixtures للغة APL. كلمات عربية للغة APL تلف حزمة pytest_lazy_fixtures.",
+  "entry": "pytest_lazy_fixtures_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-lazy-fixtures"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_lazy_fixtures"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_lazy_fixtures"
+}
