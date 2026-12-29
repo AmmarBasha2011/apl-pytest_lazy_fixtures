@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pytest_lazy_fixtures للغة APL
 
 مكتبة pytest_lazy_fixtures للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_lazy_fixtures`.
